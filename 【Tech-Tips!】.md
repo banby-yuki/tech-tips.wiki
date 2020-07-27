@@ -16,6 +16,8 @@
 [Promiseその１](https://github.com/banby-yuki/tech-tips/wiki/Promise%E3%81%A8%E3%81%AF-%E3%81%9D%E3%81%AE%EF%BC%91%E3%80%90Javascript%E3%80%91)
 
 [Promiseその2](https://github.com/banby-yuki/tech-tips/wiki/Promise%E3%81%A8%E3%81%AF-%E3%81%9D%E3%81%AE2%E3%80%90Javascript%E3%80%91)
+
+[Promiseその3 非同期通信](https://github.com/banby-yuki/tech-tips/wiki/Promise%E3%81%A8%E3%81%AF-%E3%81%9D%E3%81%AE3-%E9%9D%9E%E5%90%8C%E6%9C%9F%E9%80%9A%E4%BF%A1%E3%80%90Javascript%E3%80%91)
 ### 【Typescript】
 
 ### 【React】
