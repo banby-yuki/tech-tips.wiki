@@ -1,5 +1,10 @@
 ##  ここには勉強したことのメモたちを書き残しておくスペースです。
-**くれぐれも記事のタイトルは変更しないこと！！、タイトル名がURLになるのでタイトルを変更するとURLが変わってアクセスできなくなります。**
+**くれぐれも記事のタイトルは変更しないこと！！タイトル名がURLになるのでタイトルを変更するとURLが変わってアクセスできなくなります。**
+
+[JSを手軽に実行するならここ](https://jsfiddle.net/)
+[SQLを手軽に実行するならここ](http://sqlfiddle.com/)
+[プログラムを手軽に実行するならここ](https://rextester.com/l/ruby_online_compiler)
+[APIの実行テストするならここ](https://chrome.google.com/webstore/detail/talend-api-tester-free-ed/aejoelaoggembcahagimdiliamlcdmfm)
 
 ### 【Ruby】
 [継承チェーンとは](https://github.com/banby-yuki/tech-tips/wiki/%E7%B6%99%E6%89%BF%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E3%81%A8%E3%81%AF%E3%80%90Ruby%E3%80%91)
