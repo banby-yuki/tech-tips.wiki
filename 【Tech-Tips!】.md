@@ -13,6 +13,8 @@
 
 [Ajaxとは](https://github.com/banby-yuki/tech-tips/wiki/Ajax%E3%81%A8%E3%81%AF%E3%80%90Javascript%E3%80%91)
 
+[Promiseその１](https://github.com/banby-yuki/tech-tips/wiki/Promise%E3%81%A8%E3%81%AF-%E3%81%9D%E3%81%AE%EF%BC%91%E3%80%90Javascript%E3%80%91)
+
 ### 【Typescript】
 
 ### 【React】
