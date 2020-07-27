@@ -5,6 +5,8 @@
 [継承チェーンとは](https://github.com/banby-yuki/tech-tips/wiki/%E7%B6%99%E6%89%BF%E3%83%81%E3%82%A7%E3%83%BC%E3%83%B3%E3%81%A8%E3%81%AF%E3%80%90Ruby%E3%80%91)
 
 [メソッド探索](https://github.com/banby-yuki/tech-tips/wiki/%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89%E6%8E%A2%E7%B4%A2%E6%96%B9%E6%B3%95%E3%80%90Ruby%E3%80%91)
+
+[特異クラスと特異メソッド](https://github.com/banby-yuki/tech-tips/wiki/%E7%89%B9%E7%95%B0%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89%E3%81%A8%E7%89%B9%E7%95%B0%E3%82%AF%E3%83%A9%E3%82%B9%E3%80%90Ruby%E3%80%91)
 ### 【RubyonRails】
 
 ### 【Javascript】
