@@ -26,6 +26,8 @@
 
 ### 【Vue】
 
+[Vuexの使い方](https://github.com/banby-yuki/tech-tips/wiki/Vuex%E3%81%AE%E4%BD%BF%E3%81%84%E6%96%B9%E3%80%90Vue%E3%80%91)
+
 ### 【SQL】
 
 ### 【DB設計】
